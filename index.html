@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NICT — NIELIT O Level Course Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">NICT</div>
+        <div>
+          <h1>NIELIT O Level</h1>
+          <p>Web &amp; Publishing Course</p>
+        </div>
+      </div>
+
+      <div class="student-box">
+        <label for="studentName">Student Name</label>
+        <input type="text" id="studentName" placeholder="Enter your name..." />
+      </div>
+
+      <nav class="topic-nav" id="topicNav">
+        <button class="nav-btn active" data-topic="1">
+          <span class="nav-num">01</span>
+          <span class="nav-text">Web Publishing &amp; Browsing</span>
+        </button>
+        <button class="nav-btn" data-topic="2">
+          <span class="nav-num">02</span>
+          <span class="nav-text">Photo Editor</span>
+        </button>
+        <button class="nav-btn" data-topic="3">
+          <span class="nav-num">03</span>
+          <span class="nav-text">Editors (Notepad++ / Sublime)</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <p>WhatsApp Report Target:</p>
+        <strong>+91 7978758965</strong>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <h2 id="topicTitle">1. Web Publishing and Browsing</h2>
+          <p id="topicSubtitle">Simple English Study Notes &amp; 50 MCQ Practice Test</p>
+        </div>
+        <div class="mode-switch">
+          <button class="mode-btn active" id="studyModeBtn">Study Notes</button>
+          <button class="mode-btn" id="quizModeBtn">50 MCQ Quiz</button>
+        </div>
+      </header>
+
+      <!-- Study / Presentation Section -->
+      <section id="studySection" class="content-section">
+        <div id="studyCards" class="study-grid"></div>
+        <div class="study-cta">
+          <p>Finished reading this topic? Test your knowledge with 50 MCQs!</p>
+          <button class="primary-btn" id="startQuizFromStudy">Start 50 MCQ Quiz &rarr;</button>
+        </div>
+      </section>
+
+      <!-- Quiz Section -->
+      <section id="quizSection" class="content-section hidden">
+        <div class="quiz-header-bar">
+          <div class="quiz-stats">
+            <span>Answered: <strong id="answeredCount">0</strong> / <strong id="totalCount">50</strong></span>
+            <span>Score: <strong id="liveScore">0</strong></span>
+          </div>
+          <button class="secondary-btn" id="resetQuizBtn">Reset Quiz</button>
+        </div>
+
+        <div id="quizContainer" class="quiz-list"></div>
+
+        <div class="quiz-submit-bar">
+          <button class="primary-btn large" id="submitQuizBtn">Submit Answers &amp; View Report</button>
+        </div>
+      </section>
+
+      <!-- Summary Report Modal -->
+      <div id="reportModal" class="modal hidden">
+        <div class="modal-card">
+          <div class="modal-header">
+            <h3>Quiz Summary Report</h3>
+            <button class="close-btn" id="closeModalBtn">&times;</button>
+          </div>
+          <div class="modal-body" id="reportBody"></div>
+          <div class="modal-actions">
+            <button class="whatsapp-btn" id="sendWhatsappBtn">
+              Send Report to WhatsApp (7978758965)
+            </button>
+            <button class="secondary-btn" id="closeModalBtn2">Close</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="data/topic1.js"></script>
+  <script src="data/topic2.js"></script>
+  <script src="data/topic3.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
